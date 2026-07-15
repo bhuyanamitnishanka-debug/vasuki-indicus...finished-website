@@ -1,0 +1,6 @@
+{
+  "name": "Vasuki Indicus E-Commerce",
+  "description": "A luxury curated e-commerce store with an advanced Gemini Vision shopping assistant, featuring handcrafted shoes, kitchen appliances, and home decor.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
